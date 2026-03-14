@@ -26,11 +26,11 @@ COPY . .
 RUN mkdir -p member_photos data uploads static templates
 
 # Expose port
-EXPOSE 5000
+EXPOSE 8000
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
-    CMD curl -f http://localhost:5000/health || exit 1
+    CMD curl -f http://localhost:8000/health || exit 1
 
 # Default command (can be overridden in docker-compose)
-CMD ["gunicorn", "app:app", "--bind", "0.0.0.0:5000", "--timeout", "30", "--workers", "5", "--threads", "2"]
+CMD ["gunicorn", "app:app", "--bind", "0.0.0.0:8000", "--timeout", "30", "--workers", "5", "--threads", "2"]

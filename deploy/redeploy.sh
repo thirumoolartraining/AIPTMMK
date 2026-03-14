@@ -6,7 +6,7 @@
 
 set -e
 
-APP_DIR="/home/master/applications/$(ls /home/master/applications/ | head -1)/public_html"
+APP_DIR="/home/master/applications/ykvncyeead/public_html"
 cd "$APP_DIR"
 
 echo "── Pulling latest code..."

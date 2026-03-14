@@ -21,7 +21,7 @@ echo -e "${GREEN}═════════════════════
 
 # ── Variables (UPDATE THESE) ─────────────────────────────────────
 APP_NAME="idcard"
-APP_DIR="/home/master/applications/$(ls /home/master/applications/ | head -1)/public_html"
+APP_DIR="/home/master/applications/ykvncyeead/public_html"
 PYTHON_VERSION="3.11"
 VENV_DIR="$APP_DIR/venv"
 
